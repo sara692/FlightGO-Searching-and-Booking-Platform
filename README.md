@@ -18,25 +18,25 @@ Put the images in `docs/screenshots/` using the file names shown below. A broken
 
 ### 1. Search results in English
 
-![Search results in English](docs/screenshots/search-en.png)
+<img width="1862" height="910" alt="c1" src="https://github.com/user-attachments/assets/110fe911-bc58-44ef-afcc-dbc49238b672" />
 
 The visitor enters origin, destination, date and passengers. Offers appear as cards showing the airline, departure and arrival times, duration, number of stops and the price per passenger, with sorting by price, duration or departure time. The `source` of each offer is `serpapi` for live Google Flights data or `sample` for the built-in demo data.
 
 ### 2. Search results in Arabic
 
-![Search results in Arabic](docs/screenshots/search-ar.png)
+<img width="1879" height="915" alt="c2" src="https://github.com/user-attachments/assets/631ab2c8-61fe-4d9d-a7c0-6665437b22ce" />
 
 The same search after switching the language to Arabic. The whole page flips to right-to-left, labels are translated, and dates, times and prices are formatted for Arabic with `Intl`. It shows that the interface is bilingual and not only a translated header.
 
 ### 3. Booking
 
-![Booking form and confirmation](docs/screenshots/booking.png)
+<img width="1867" height="891" alt="c3" src="https://github.com/user-attachments/assets/a154de64-42c3-41db-a7e3-23769b80f88e" />
 
 After choosing an offer, a signed-out visitor is asked to sign in or register. The signed-in user enters the passenger names and confirms. The confirmation shows the booking reference (`FG-XXXXXXXX`), the itinerary, the total price, and the notice that this is a **virtual booking, not valid for air travel**. The booking then appears in the user's booking history.
 
 ### 4. Admin site
 
-![Admin overview](docs/screenshots/admin.png)
+<img width="1898" height="884" alt="c4" src="https://github.com/user-attachments/assets/285d3017-2dd7-4745-830d-c17e657d311f" />
 
 The staff area at `/admin`, available to support, admin and super admin roles only. It shows the overview metrics (users, active users, bookings, revenue, bookings by status), with tabs for user search and role changes, booking search, the site announcement, and the audit log. Support staff can read, and only administrators can change roles, edit the announcement or see the audit log.
 
