@@ -1,0 +1,21 @@
+classDiagram
+  class backend {
+  }
+  class api {
+  }
+  class db {
+  }
+  class main {
+  }
+  class models {
+  }
+  class provider {
+  }
+  class security {
+  }
+  api --> db
+  api --> models
+  api --> security
+  db --> security
+  main --> api
+  main --> db

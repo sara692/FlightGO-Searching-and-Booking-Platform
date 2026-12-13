@@ -1,0 +1,53 @@
+:root {
+  --brand-950: #0b0b0c;
+  --brand-900: #141416;
+  --brand-800: #202024;
+  --gold-500: #c9a44c;
+  --gold-400: #e0bd69;
+  --gold-700: #8e6f2d;
+  --neutral-50: #f7f6f2;
+  --muted: #b5b3ad;
+  --outline: #3a3a40;
+  --success: #24845a;
+  --danger-text: #e57373;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, 'Segoe UI', system-ui, sans-serif;
+  line-height: 1.5;
+  background: var(--brand-950);
+  color: var(--neutral-50);
+}
+
+html[dir='rtl'] body {
+  font-family: Cairo, 'IBM Plex Sans Arabic', 'Segoe UI', system-ui, sans-serif;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold-400);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

@@ -1,0 +1,5 @@
+Method,Name,Error,Occurrences,First Seen,Last Seen
+GET,GET /api/airports/search,RemoteDisconnected('Remote end closed connection without response'),1,2026-12-13T11:24:46Z,2026-12-13T11:24:46Z
+POST,POST /api/bookings,"ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)",1,2026-12-13T11:24:52Z,2026-12-13T11:24:52Z
+GET,GET /api/bookings,RemoteDisconnected('Remote end closed connection without response'),4,2026-12-13T11:24:34Z,2026-12-13T11:24:52Z
+GET,GET /api/flights,RemoteDisconnected('Remote end closed connection without response'),2,2026-12-13T11:24:46Z,2026-12-13T11:24:49Z

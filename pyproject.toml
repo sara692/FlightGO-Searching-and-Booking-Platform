@@ -1,0 +1,44 @@
+[project]
+name = "flightgo"
+version = "0.1.0"
+description = "FlightGO flight search and booking demo"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "httpx",
+    "langchain>=1.0",
+    "langchain-openai>=1.0",
+    "langgraph>=1.0",
+    "python-dotenv",
+    "slowapi>=0.1.10",
+    "prometheus-fastapi-instrumentator>=7.1.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "pytest-cov",
+    "pytest-playwright",
+    "ruff",
+    "pyright",
+    "locust>=2.48.0",
+]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pyright]
+include = ["backend", "agent", "tests", "e2e"]
+typeCheckingMode = "strict"
+reportMissingTypeStubs = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=backend --cov=agent --cov-report=term-missing --cov-fail-under=80"
+
+[tool.coverage.run]
+branch = true

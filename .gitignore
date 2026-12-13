@@ -1,0 +1,51 @@
+# Secrets. Never commit keys, passwords or tokens.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+secrets.json
+
+# Databases and backups. They hold password hashes, sessions, customer emails and bookings.
+*.db
+*.db-*
+*.db.*
+*.sqlite
+*.sqlite3
+
+# Logs. They can contain tokens, emails and request bodies.
+*.log
+logs/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.eggs/
+*.egg-info/
+build/
+dist/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage/
+htmlcov/
+
+# Node
+node_modules/
+dashboard/dist/
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/

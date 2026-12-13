@@ -1,0 +1,546 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+.header {
+  background: var(--brand-900);
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1rem clamp(1rem, 4vw, 3rem);
+}
+
+.header nav {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.header nav a {
+  padding: 0.5rem 0;
+  transition: color 0.2s;
+}
+
+.header nav a:hover {
+  color: var(--gold-400);
+}
+
+.account {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.nav-button {
+  padding: 0.5rem 0;
+  font: inherit;
+  font-weight: 600;
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.nav-button:hover {
+  color: var(--gold-400);
+}
+
+.link-button {
+  padding: 0;
+  font: inherit;
+  color: var(--gold-400);
+  background: none;
+  border: 0;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.link-button:hover {
+  color: var(--gold-500);
+}
+
+.panel {
+  background: var(--brand-800);
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: grid;
+  gap: 1rem;
+  align-content: start;
+}
+
+.panel h2 {
+  font-size: 1.375rem;
+}
+
+.panel-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: 1rem;
+  align-items: end;
+}
+
+.form-grid > .button {
+  justify-self: start;
+}
+
+.form-grid > .field > span,
+.form-grid > label > span {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.passenger {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem 1rem;
+  border: 1px solid var(--outline);
+  border-radius: 10px;
+  padding: 1rem;
+  margin: 0;
+}
+
+.passenger legend {
+  padding-inline: 0.4rem;
+  font-weight: 700;
+  color: var(--gold-400);
+}
+
+.summary {
+  display: grid;
+  gap: 0.25rem;
+  padding: 1rem;
+  background: var(--brand-950);
+  border-radius: 10px;
+}
+
+.summary strong {
+  font-size: 1.125rem;
+}
+
+.passenger-list {
+  margin: 0;
+  padding-inline-start: 1.25rem;
+  display: grid;
+  gap: 0.25rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.reference {
+  font-size: 1.25rem;
+  letter-spacing: 0.04em;
+}
+
+.field {
+  position: relative;
+}
+
+.listbox {
+  position: absolute;
+  z-index: 10;
+  inset-block-start: calc(100% + 0.25rem);
+  inset-inline: 0;
+  max-height: 16rem;
+  overflow-y: auto;
+  margin: 0;
+  padding: 0.25rem;
+  list-style: none;
+  background: var(--brand-800);
+  border: 1px solid var(--outline);
+  border-radius: 8px;
+  box-shadow: 0 12px 28px rgb(0 0 0 / 45%);
+}
+
+.option {
+  display: grid;
+  gap: 0.125rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 400;
+}
+
+.option:hover,
+.option.active {
+  background: var(--brand-950);
+}
+
+.booking-card {
+  grid-template-columns: 1fr 1.5fr 1fr;
+}
+
+.wordmark {
+  font-size: 1.375rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--gold-500);
+}
+
+main {
+  flex: 1;
+  width: min(100%, 72rem);
+  margin-inline: auto;
+  padding: clamp(1.5rem, 5vw, 4rem) clamp(1rem, 4vw, 3rem);
+  display: grid;
+  gap: 2.5rem;
+}
+
+.hero {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.hero h1 {
+  font-size: clamp(1.75rem, 5vw, 3rem);
+  line-height: 1.15;
+  font-weight: 800;
+}
+
+.search-panel {
+  margin-block-start: 1.25rem;
+  background: var(--brand-800);
+  border-radius: 12px;
+  padding: 1.25rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  gap: 1rem;
+  align-items: end;
+}
+
+.field {
+  display: grid;
+  gap: 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.field.inline {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.control {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.75rem;
+  font: inherit;
+  font-weight: 400;
+  color: var(--neutral-50);
+  background: var(--brand-950);
+  border: 1px solid var(--outline);
+  border-radius: 8px;
+  transition: border-color 0.2s;
+}
+
+.control:hover {
+  border-color: var(--gold-700);
+}
+
+.header .control {
+  width: auto;
+}
+
+.button {
+  min-height: 2.75rem;
+  padding: 0.5rem 1.5rem;
+  font: inherit;
+  font-weight: 700;
+  color: var(--brand-950);
+  background: var(--gold-500);
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.button:hover:not(:disabled) {
+  background: var(--gold-400);
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.message {
+  padding: 1rem 0;
+}
+
+.message.error {
+  color: var(--danger-text);
+}
+
+.results {
+  display: grid;
+  gap: 1rem;
+  align-content: start;
+}
+
+.results-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.results-bar h2 {
+  font-size: 1.375rem;
+}
+
+.cards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.card {
+  background: var(--brand-800);
+  border-radius: 12px;
+  padding: 1.25rem;
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  align-items: center;
+  gap: 1rem;
+}
+
+.card-airline,
+.card-price,
+.card-stop,
+.card-path {
+  display: grid;
+  gap: 0.125rem;
+}
+
+.card-airline,
+.card-stop {
+  justify-items: start;
+}
+
+.card-route {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.card-stop strong,
+.card-price strong {
+  font-size: 1.25rem;
+}
+
+.card-path {
+  text-align: center;
+  font-size: 0.875rem;
+}
+
+.card-price {
+  justify-items: end;
+  text-align: end;
+}
+
+.footer {
+  background: var(--brand-900);
+  padding: 1.5rem clamp(1rem, 4vw, 3rem);
+  display: grid;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.announcement {
+  padding: 0.75rem 1rem;
+  color: var(--brand-950);
+  background: var(--gold-500);
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.admin-signin {
+  flex: 1;
+  width: min(100%, 32rem);
+  margin-inline: auto;
+  padding: clamp(1.5rem, 5vw, 4rem) clamp(1rem, 4vw, 3rem);
+  display: grid;
+  align-content: start;
+}
+
+.admin-main {
+  width: min(100%, 84rem);
+  display: grid;
+  gap: 1.5rem;
+  align-content: start;
+}
+
+.admin-intro h1 {
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+  font-weight: 800;
+}
+
+.admin-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  padding-block-end: 0.5rem;
+  border-bottom: 1px solid var(--outline);
+}
+
+.admin-tabs .nav-button[aria-current='page'] {
+  color: var(--gold-400);
+}
+
+.admin-section {
+  display: grid;
+  gap: 1rem;
+  align-content: start;
+}
+
+.admin-search {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 1rem;
+}
+
+.admin-search .field {
+  flex: 1;
+  min-width: 12rem;
+}
+
+.admin-content-form {
+  display: grid;
+  gap: 1rem;
+  justify-items: start;
+}
+
+.admin-content-form .field {
+  width: 100%;
+}
+
+.admin-content-form textarea.control {
+  min-height: 6rem;
+  resize: vertical;
+}
+
+.metrics {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 0.75rem;
+}
+
+.metric {
+  background: var(--brand-800);
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  display: grid;
+  gap: 0.25rem;
+}
+
+.metric strong {
+  font-size: 1.5rem;
+}
+
+.status-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.status-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  background: var(--brand-800);
+  border-radius: 12px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.table th,
+.table td {
+  padding: 0.75rem 1rem;
+  text-align: start;
+  white-space: nowrap;
+}
+
+.table th {
+  color: var(--gold-400);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.table tbody tr + tr {
+  border-top: 1px solid var(--outline);
+}
+
+.table .control {
+  min-height: 2.25rem;
+  padding-block: 0.25rem;
+}
+
+.tag {
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+@media (max-width: 40rem) {
+  .header {
+    flex-wrap: wrap;
+  }
+
+  .card {
+    grid-template-columns: 1fr;
+  }
+
+  .card-price {
+    justify-items: start;
+    text-align: start;
+  }
+
+  .passenger {
+    grid-template-columns: 1fr;
+  }
+}
